@@ -1,0 +1,28 @@
+{
+  "name": "nudgebot",
+  "version": "1.0.0",
+  "description": "Assistant IA personnel polyvalent et compétent",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "format": "prettier --write src/"
+  },
+  "keywords": ["ai", "assistant", "chatbot", "productivity", "tools"],
+  "author": "ForceNova",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.53.0",
+    "prettier": "^3.0.3",
+    "nodemon": "^3.0.1"
+  }
+}
